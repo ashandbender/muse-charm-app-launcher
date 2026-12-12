@@ -7,7 +7,7 @@ href (`../<slug>/`), so the marbles resolve when the launcher sits alongside
 the other Spaces.
 
 > **Designed for Muse — especially for use on the Muse Charm — by
-> [@ashandbender](https://github.com/ashandbender) and Bender, his Muse.**
+> [@ashandscarlet](https://github.com/ashandscarlet) and Scarlett, his Muse.**
 
 
 ## Credit
