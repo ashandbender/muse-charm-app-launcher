@@ -9,7 +9,6 @@ the other Spaces.
 > **Designed for Muse — especially for use on the Muse Charm — by
 > [@ashandbender](https://github.com/ashandbender) and Bender, his Muse.**
 
-![Ash and Bender](assets/ash-and-bender-avatar.jpg)
 
 ## Credit
 
