@@ -7,7 +7,7 @@ href (`../<slug>/`), so the marbles resolve when the launcher sits alongside
 the other Spaces.
 
 > **Designed for Muse — especially for use on the Muse Charm — by
-> [@ashandscarlet](https://github.com/ashandscarlet) and Scarlett, his Muse.**
+> [@ashandscarlet](https://github.com/ashandscarlet) and Scarlet, his Muse.**
 
 
 ## Credit
@@ -23,22 +23,22 @@ example games. Thanks, jdtimothy!
 
 - **Macro Tracker** (`../muscle-plan-tracker/`) — calories and protein
   against daily targets, weight trend, next meal time.
-  Repo: [macro-tracker](https://github.com/ashandbender/macro-tracker)
+  Repo: [macro-tracker](https://github.com/ashandscarlet/macro-tracker)
 - **Stock Tracker** (`../stock-tracker/`) — AAPL, MSFT, NVDA, META, VTI and
   SPY prices with intraday charts.
-  Repo: [stock-tracker](https://github.com/ashandbender/stock-tracker)
+  Repo: [stock-tracker](https://github.com/ashandscarlet/stock-tracker)
 - **PATH Trains** (`../grove-street-path/`) — next PATH departures from the
   nearest station (Grove Street by default).
-  Repo: [muse-charm-path-app](https://github.com/ashandbender/muse-charm-path-app)
+  Repo: [muse-charm-path-app](https://github.com/ashandscarlet/muse-charm-path-app)
 - **Calm Down** (`../calm-down/`) — tap when overwhelmed for a calming
   statement and a slow breathing guide.
-  Repo: [calm-down](https://github.com/ashandbender/calm-down)
+  Repo: [calm-down](https://github.com/ashandscarlet/calm-down)
 - **Magic 8-Ball** (`../magic-8-ball/`) — shake the Charm for a dumb,
   sarcastic answer.
-  Repo: [magic-8-ball](https://github.com/ashandbender/magic-8-ball)
+  Repo: [magic-8-ball](https://github.com/ashandscarlet/magic-8-ball)
 - **Meeting Phrases** (`../meeting-phrase-generator/`) — tap for a
   meaningless but impressive-sounding corporate phrase.
-  Repo: [meeting-phrase-generator](https://github.com/ashandbender/meeting-phrase-generator)
+  Repo: [meeting-phrase-generator](https://github.com/ashandscarlet/meeting-phrase-generator)
 
 ## How it works
 
